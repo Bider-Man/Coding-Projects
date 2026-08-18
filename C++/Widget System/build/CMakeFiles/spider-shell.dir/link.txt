@@ -1,0 +1,1 @@
+/nix/store/crlxgv1w3pgmb3y4xr1zmj2wfahhjpgv-gcc-wrapper-13.4.0/bin/g++ -Wl,--dependency-file=CMakeFiles/spider-shell.dir/link.d "CMakeFiles/spider-shell.dir/main.cpp.o" "CMakeFiles/spider-shell.dir/modules/cheatsheet/keybinds.cpp.o" -o spider-shell  libcore.a

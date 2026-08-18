@@ -1,0 +1,2 @@
+/nix/store/crlxgv1w3pgmb3y4xr1zmj2wfahhjpgv-gcc-wrapper-13.4.0/bin/ar qc libcore.a CMakeFiles/core.dir/core/ipc_client.cpp.o
+/nix/store/crlxgv1w3pgmb3y4xr1zmj2wfahhjpgv-gcc-wrapper-13.4.0/bin/ranlib libcore.a

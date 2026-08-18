@@ -1,0 +1,4 @@
+/home/bider-man/Coding-Projects/C++/Widget System/build/CMakeFiles/core.dir
+/home/bider-man/Coding-Projects/C++/Widget System/build/CMakeFiles/spider-shell.dir
+/home/bider-man/Coding-Projects/C++/Widget System/build/CMakeFiles/edit_cache.dir
+/home/bider-man/Coding-Projects/C++/Widget System/build/CMakeFiles/rebuild_cache.dir
